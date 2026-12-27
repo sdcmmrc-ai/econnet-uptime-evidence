@@ -1,12 +1,12 @@
 {
   "schema_version": "econnet-observer-external-uptime/1.0.0",
-  "sequence": 775,
-  "generated_at": "2026-12-27T01:30:45Z",
-  "fresh_until": "2026-12-27T02:50:45Z",
+  "sequence": 776,
+  "generated_at": "2026-12-27T07:43:43Z",
+  "fresh_until": "2026-12-27T09:03:43Z",
   "producer": "github-actions-external-uptime",
   "observation_window": {
-    "started_at": "2026-12-27T01:29:38Z",
-    "ended_at": "2026-12-27T01:30:44Z"
+    "started_at": "2026-12-27T07:42:38Z",
+    "ended_at": "2026-12-27T07:43:43Z"
   },
   "current_status": "down",
   "last_success_at": "2026-09-20T06:26:53Z",
@@ -22,7 +22,7 @@
     {
       "monitor_id_hash": "ee5816560bb7f2fd926b78b7d47bf5281a4b7d7795ad5b8275e9520727e05db8",
       "endpoint_category": "dns",
-      "last_check_at": "2026-12-27T01:29:38Z",
+      "last_check_at": "2026-12-27T07:42:38Z",
       "current_status": "healthy",
       "failure_category": "none",
       "http_status": null,
@@ -33,14 +33,14 @@
       "dns_status": "resolved",
       "content_status": "not_applicable",
       "consecutive_failures": 0,
-      "consecutive_successes": 776,
+      "consecutive_successes": 777,
       "incident_id_hash": null,
       "incident_started_at": null
     },
     {
       "monitor_id_hash": "67fafe5bfcc53d87ac96d3c5c293a8c67d38e3d33837247099f7c1040471fd74",
       "endpoint_category": "tls",
-      "last_check_at": "2026-12-27T01:29:38Z",
+      "last_check_at": "2026-12-27T07:42:38Z",
       "current_status": "healthy",
       "failure_category": "none",
       "http_status": null,
@@ -51,24 +51,24 @@
       "dns_status": "not_applicable",
       "content_status": "not_applicable",
       "consecutive_failures": 0,
-      "consecutive_successes": 107,
+      "consecutive_successes": 108,
       "incident_id_hash": null,
       "incident_started_at": null
     },
     {
       "monitor_id_hash": "e85ff9719c86c2f3096b02ffad2bce20d80ff46511147e5fd62d613027b7d148",
       "endpoint_category": "route_no",
-      "last_check_at": "2026-12-27T01:29:38Z",
+      "last_check_at": "2026-12-27T07:42:38Z",
       "current_status": "down",
       "failure_category": "content_missing",
       "http_status": 200,
       "redirect_count": 0,
-      "response_time_ms": 890,
+      "response_time_ms": 710,
       "tls_status": "not_applicable",
       "certificate_expires_at": null,
       "dns_status": "not_applicable",
       "content_status": "missing",
-      "consecutive_failures": 414,
+      "consecutive_failures": 415,
       "consecutive_successes": 0,
       "incident_id_hash": "380c7b3236fb9080ddb92181f95b05ecc1cec5f9fb60296c7b1d906f552c9c0d",
       "incident_started_at": "2026-11-21T16:27:54Z"
@@ -76,17 +76,17 @@
     {
       "monitor_id_hash": "1acfea4abf3c63a1145b3758e40f3602573b818e8a5539576a689d6ca8679c5f",
       "endpoint_category": "route_en",
-      "last_check_at": "2026-12-27T01:29:38Z",
+      "last_check_at": "2026-12-27T07:42:38Z",
       "current_status": "down",
       "failure_category": "content_missing",
       "http_status": 200,
       "redirect_count": 0,
-      "response_time_ms": 353,
+      "response_time_ms": 435,
       "tls_status": "not_applicable",
       "certificate_expires_at": null,
       "dns_status": "not_applicable",
       "content_status": "missing",
-      "consecutive_failures": 414,
+      "consecutive_failures": 415,
       "consecutive_successes": 0,
       "incident_id_hash": "380c7b3236fb9080ddb92181f95b05ecc1cec5f9fb60296c7b1d906f552c9c0d",
       "incident_started_at": "2026-11-21T16:27:54Z"
@@ -94,28 +94,28 @@
     {
       "monitor_id_hash": "16e98aac516fe24c913a3330454e44a6e3376ecb1be6241f16a6b16eb3a029e1",
       "endpoint_category": "route_ar",
-      "last_check_at": "2026-12-27T01:29:38Z",
+      "last_check_at": "2026-12-27T07:42:38Z",
       "current_status": "down",
       "failure_category": "content_missing",
       "http_status": 200,
       "redirect_count": 0,
-      "response_time_ms": 606,
+      "response_time_ms": 410,
       "tls_status": "not_applicable",
       "certificate_expires_at": null,
       "dns_status": "not_applicable",
       "content_status": "missing",
-      "consecutive_failures": 414,
+      "consecutive_failures": 415,
       "consecutive_successes": 0,
       "incident_id_hash": "380c7b3236fb9080ddb92181f95b05ecc1cec5f9fb60296c7b1d906f552c9c0d",
       "incident_started_at": "2026-11-21T16:27:54Z"
     }
   ],
-  "previous_evidence_fingerprint": "4400ee5febc96166299b8110fe55218fee07e303e9caa143edd9caf0f3b26014",
-  "evidence_fingerprint": "e488f02e1e5ea02ec5f8d4a6cc3f96f99aceb4a4c4b701bdbfba7f0abe4d6cf4",
+  "previous_evidence_fingerprint": "e488f02e1e5ea02ec5f8d4a6cc3f96f99aceb4a4c4b701bdbfba7f0abe4d6cf4",
+  "evidence_fingerprint": "232d7e13a87136ce843542ceaf333f4110ff4efad2df0d5de60efeefbf8b5ceb",
   "authentication": {
     "scheme": "ed25519",
     "key_id": "econnet-uptime-ed25519-2026-01",
     "signature_domain": "econnet-observer-external-uptime/1.0.0",
-    "signature": "fO7JtalVJ6LgKs6uBAPYFG1T4xHlkjVj0Jwh5KmzN+lZgqXgEMPS9UgpoBu6FfdvXej+R+9Jl66jTzRpHKVGDg=="
+    "signature": "MG9giafGTlDmV0vCbRX1mjMleatpvDFdE6bbeSZOjtfud4ocXxqqff2JYMjMR/hOUCysDfwYW9NJcKYBu2BUBA=="
   }
 }
